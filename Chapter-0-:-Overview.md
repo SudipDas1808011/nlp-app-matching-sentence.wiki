@@ -28,21 +28,4 @@ flowchart TD
     A4 -- "Uses for sentence embeddings" --> A3
     A5 -- "Uses for sentence embeddings" --> A3
     A4 -- "Provides trained data for" --> A5
-```
 
-## Chapters
-
-1. [User Interface
-](01_user_interface_.md)
-2. [Backend API Endpoints
-](02_backend_api_endpoints_.md)
-3. [AI Sentence Generation
-](03_ai_sentence_generation_.md)
-4. [Model Training & Data Persistence
-](04_model_training___data_persistence_.md)
-5. [Sentence Embedding Model
-](05_sentence_embedding_model_.md)
-6. [Sentence Similarity Tester
-](06_sentence_similarity_tester_.md)
-
----
