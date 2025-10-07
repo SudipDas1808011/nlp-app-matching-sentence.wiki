@@ -1,7 +1,6 @@
 # How User Will Use it
 ## Installation
 ```
-bash
 git clone https://github.com/shamahoque/nlp-sentence-match.git
 ```
 ## Level & Scene Manager
