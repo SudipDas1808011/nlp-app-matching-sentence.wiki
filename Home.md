@@ -1,6 +1,9 @@
 # How User Will Use it
 ## Installation
-`git clone https://github.com/shamahoque/nlp-sentence-match.git`
+```
+bash
+git clone https://github.com/shamahoque/nlp-sentence-match.git
+```
 ## Level & Scene Manager
 ## Sentence Generation
 ## Edit Sentence
