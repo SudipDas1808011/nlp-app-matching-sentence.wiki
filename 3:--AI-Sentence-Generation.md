@@ -1,8 +1,7 @@
 # AI Sentence Generation
 
-In [Chapter 1: User Interface](01_user_interface_.md), you learned about the friendly buttons and text boxes you interact with. In [Chapter 2: Backend API Endpoints](02_backend_api_endpoints_.md), we saw how clicking a button like "Generate Sentences" sends a message through a special "doorway" (the `/api/generate` endpoint) to the backend.
 
-Now, it's time to step *through* that doorway! What happens inside when the backend receives your request to generate sentences? This is where the magic of **AI Sentence Generation** comes in.
+It's time to step *through* that doorway! What happens inside when the backend receives your request to generate sentences? This is where the magic of **AI Sentence Generation** comes in.
 
 ## What Problem Does AI Sentence Generation Solve?
 
@@ -233,4 +232,3 @@ To use `GoogleGenAI`, we need to make sure it's listed as a dependency in our pr
 
 You've now seen how our `nlp-app-matching-sentence` uses the power of AI to generate new sentences! This component acts as a creative assistant, taking one sentence and, with the help of OpenAI LLM and clear instructions, spinning it into multiple, similar rephrased versions. This process is vital for creating the rich dataset our AI will learn from.
 
-In the next chapter, we'll take these generated sentences and learn how we "teach" our AI model using them. Get ready for [Chapter 4: Model Training & Data Persistence](04_model_training___data_persistence_.md)!
