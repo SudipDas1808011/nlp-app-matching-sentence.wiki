@@ -1,5 +1,4 @@
-# Chapter 1: User Interface
-
+# Overview
 Imagine you have a super-smart robot that can understand and create sentences. How would you tell it what to do, and how would you see what it comes up with? You wouldn't directly talk to its computer brain, right? You'd need a screen, buttons, and places to type!
 
 That's exactly what the **User Interface (UI)** is for our `nlp-app-matching-sentence` project. It's like the control panel and display screen of our app. It gives you, the user, a friendly way to interact with the powerful technology working underneath.
