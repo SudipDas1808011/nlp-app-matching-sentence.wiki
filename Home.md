@@ -10,6 +10,11 @@ cd nlp-sentence-match
 npm install
 ```
 create `.env.local` file in root directory
+Inside the .env.local file use your `OPENAI_API_KEY=`*************** (paste your api key here)
+```
+npm run dev
+```
+Your server will start and browse for `localhost:3000` in your browser.
 ## Level & Scene Manager
 ## Sentence Generation
 ## Edit Sentence
