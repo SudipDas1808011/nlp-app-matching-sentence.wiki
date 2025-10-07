@@ -3,6 +3,13 @@
 ```
 git clone https://github.com/shamahoque/nlp-sentence-match.git
 ```
+```
+cd nlp-sentence-match
+```
+```
+npm install
+```
+create `.env.local` file in root directory
 ## Level & Scene Manager
 ## Sentence Generation
 ## Edit Sentence
