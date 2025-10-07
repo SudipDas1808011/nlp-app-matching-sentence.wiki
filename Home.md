@@ -27,10 +27,13 @@ When you click on `Edit` button a popup will appear where you can edit text and 
 ## Remove Sentnece
 When you click on remove button , the sentence immediately delete from the list and you cannot undo it. So, be careful to remove sentence.
 ## Model Training
-After all set you can train the model by clicking `Train Model` button.
+After all set, you can train the model by clicking `Train Model` button. It will train the model. If you using your existing session then `update` button will appear you have to click on that button.
 ### Training Existing sentence
+If you create sentences and exit or go back from the site, after coming back it will automatically fetch your previous sentences and you can train them with further modification. Or you can just test the model by giving sentences.
 ## Test/Match Sentences
 ## Adding Test Sentences
+After training completion, you can enter sample sentence and click on `Add` button to add the sample sentence to the list. Thus you can test the model with multiple sentences.
 ## Editing Test Sentences
+Also here, you can edit sentence. When you click on `Edit` button, don't think it get removed but it will appear in textBox from where you can edit and add it to the list.
 ## Locate Generated Trained Model
-## See Data In MongoDB
+When you click on `Match Collected Sentence` button, after calculating, it will show **Overall_Score** in `Test Results:`. There will create a JSON embedding file for this test. If you test it further and accuracy won't be improved then no change will happen both in database and generated file. But , if accuracy get improved, then JSON will be replaced with current accuracy and the mondgodb database will also be updated with better accuracy result. As the model name the generated best accuracy JSON file path will save in database
