@@ -1,8 +1,8 @@
 # Sentence Similarity Tester
 
-In [Chapter 5: Sentence Embedding Model](05_sentence_embedding_model_.md), we explored the powerful "fingerprint machine" that turns human sentences into unique numerical codes called **embeddings**. These embeddings are like digital DNA for sentences, capturing their meaning in a way computers can understand.
+In [Chapter 5: Sentence Embedding Model](https://github.com/SudipDas1808011/nlp-app-matching-sentence/wiki/Chapter-5:-Sentence-Embedding-Model), we explored the powerful "fingerprint machine" that turns human sentences into unique numerical codes called **embeddings**. These embeddings are like digital DNA for sentences, capturing their meaning in a way computers can understand.
 
-Now, imagine you have a new fingerprint and you want to find out if it matches any fingerprints in a vast database. That's exactly what the **Sentence Similarity Tester** does for our `nlp-app-matching-sentence`! This is where the training we did in [Chapter 4: Model Training & Data Persistence](04_model_training___data_persistence_.md) truly pays off.
+Now, imagine you have a new fingerprint and you want to find out if it matches any fingerprints in a vast database. That's exactly what the **Sentence Similarity Tester** does for our `nlp-app-matching-sentence`! This is where the training we did in [Chapter 4: Model Training & Data Persistence](https://github.com/SudipDas1808011/nlp-app-matching-sentence/wiki/Chapter-4:-Model-Training-&-Data-Persistence) truly pays off.
 
 ## What Problem Does the Sentence Similarity Tester Solve?
 
