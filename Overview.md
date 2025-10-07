@@ -1,5 +1,5 @@
 
-# Tutorial: nlp-app-matching-sentence
+# nlp-app-matching-sentence
 
 This project is an **NLP web application** that allows users to *generate* multiple similar sentences from an initial input using a large language model. These generated sentences are then collected and used to *train a machine learning model*, which learns their meanings by converting them into numerical representations. Finally, the user can input a new sentence, and the application will *test* it against the trained data to find the *most semantically similar* match.
 
