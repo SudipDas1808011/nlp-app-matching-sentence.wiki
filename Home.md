@@ -9,9 +9,9 @@ cd nlp-sentence-match
 ```
 npm install
 ```
-create `.env.local` file in root directory
-Inside the .env.local file use your `OPENAI_API_KEY=`*************** (paste your api key here)
-**Download** and **Install** `MongoDB` from [MongoDB_Download](https://www.mongodb.com/try/download/community)
+1. create `.env.local` file in root directory
+2. Inside the .env.local file use your `OPENAI_API_KEY=`*************** (paste your api key here)
+3. **Download** and **Install** `MongoDB` from [MongoDB_Download](https://www.mongodb.com/try/download/community)
 ```
 npm run dev
 ```
