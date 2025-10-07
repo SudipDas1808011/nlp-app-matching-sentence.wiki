@@ -1,6 +1,6 @@
 # Sentence Embedding Model
 
-In [Chapter 4: Model Training & Data Persistence](04_model_training___data_persistence_.md), you learned how we prepare sentences for our AI by creating special "numerical fingerprints" called **embeddings**, and how we store this information. We briefly mentioned a "Sentence Embedding Model" that does this conversion.
+In [Chapter 4: Model Training & Data Persistence](https://github.com/SudipDas1808011/nlp-app-matching-sentence/wiki/Chapter-4:-Model-Training-&-Data-Persistence), you learned how we prepare sentences for our AI by creating special "numerical fingerprints" called **embeddings**, and how we store this information. We briefly mentioned a "Sentence Embedding Model" that does this conversion.
 
 Now, it's time to open up that "fingerprint machine" and see exactly how it works! This chapter will dive into the heart of our application: the **Sentence Embedding Model**.
 
